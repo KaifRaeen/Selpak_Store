@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8fbff">
+  <meta name="description" content="Explore the Selpak 2026 catalogue in a considered, catalogue-led shopping experience. Browse everyday paper, tissue and wipe formats with listed prices and specifications.">
+  <title>Selpak — Everyday, elevated</title>
+  <link rel="icon" type="image/png" href="assets/selpak-mark.png">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/catalogue.js" defer></script>
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <div class="announcement-bar">
+    <span>SELPAK PRODUCT CATALOGUE 2026</span>
+    <span class="announcement-note">A clearer way to explore the everyday</span>
+    <a href="#catalogue">Discover the range <span aria-hidden="true">↗</span></a>
+  </div>
+
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Selpak home">
+      <img src="assets/selpak-mark.png" alt="" width="44" height="40">
+      <span class="brand-word">Selpak<span class="brand-period">.</span></span>
+    </a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#collections">Collections</a>
+      <a href="#catalogue">Shop all</a>
+      <a href="#story">Our catalogue</a>
+    </nav>
+    <div class="header-actions">
+      <button class="header-icon search-jump" type="button" aria-label="Search the catalogue"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.5"></circle><path d="m16 16 4.2 4.2"></path></svg><span>Search</span></button>
+      <button class="header-icon" id="wishlistOpen" type="button" aria-label="Open wishlist"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 8.7c0 5.2-8.5 10.1-8.5 10.1S3.5 13.9 3.5 8.7A4.2 4.2 0 0 1 12 6.8a4.2 4.2 0 0 1 8.5 1.9Z"></path></svg><span>Saved</span><b class="count-badge" id="wishlistCount">0</b></button>
+      <button class="header-icon cart-header" id="cartOpen" type="button" aria-label="Open shopping bag"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8.5h14l1 12H4l1-12Z"></path><path d="M9 9V6a3 3 0 0 1 6 0v3"></path></svg><span>Bag</span><b class="count-badge" id="cartCount">0</b></button>
+      <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-label="Open navigation"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero section-shell" aria-labelledby="heroTitle">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-rule"></span> THE EVERYDAY EDIT · 2026</p>
+        <h1 id="heroTitle">Everyday essentials,<br><em>in their best light.</em></h1>
+        <p class="hero-description">Explore the Selpak 2026 catalogue — paper for the home, tissue, wipes and professional formats. Each product detail is grounded in the supplied catalogue.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#catalogue">Explore the catalogue <span aria-hidden="true">↗</span></a>
+          <a class="text-link" href="#collections">Browse collections <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="hero-index"><span>01</span><span class="index-line"></span><span>56 catalogue entries</span></div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-orbit" aria-hidden="true"></div>
+        <div class="hero-stamp"><span>SELPAK</span><small>CATALOGUE<br>2026</small></div>
+        <div class="hero-product-wrap">
+          <img class="hero-product" src="assets/catalogue/img-014.png" alt="Selpak Toilet Roll 32+8 Rolls/Pack from the 2026 catalogue">
+        </div>
+        <div class="hero-product-note">
+          <span class="note-kicker">A considered range</span>
+          <span class="note-title">Made for everyday routines</span>
+          <span class="note-caption">A look at the Selpak 2026 catalogue</span>
+        </div>
+        <div class="hero-side-note" aria-hidden="true">SOFTLY<br>IN THE<br>DETAILS</div>
+      </div>
+      <div class="hero-footnote"><span>01 / 10</span><span>COLLECTIONS FOR HOME &amp; WORK</span><span>SCROLL TO EXPLORE ↓</span></div>
+    </section>
+
+    <section class="intro-strip" aria-label="Catalogue note">
+      <div class="strip-mark">S</div>
+      <p>A catalogue, made easier to explore.</p>
+      <span>ORIGINAL PRODUCT IMAGERY · CATALOGUE-LISTED MRPs · 2026 EDITION</span>
+    </section>
+
+    <section class="collections-section section-shell" id="collections" aria-labelledby="collectionsTitle">
+      <div class="section-heading heading-asymmetric">
+        <div><p class="eyebrow">01 — FIND YOUR FORMAT</p><h2 id="collectionsTitle">A place for<br><em>everyday things.</em></h2></div>
+        <p class="section-lede">From toilet paper and kitchen rolls to facial tissue, wipes and professional formats — browse the range by collection.</p>
+      </div>
+      <div class="category-grid" id="categoryGrid" aria-label="Shop product collections"></div>
+    </section>
+
+    <section class="featured-section" aria-labelledby="featuredTitle">
+      <div class="section-shell">
+        <div class="section-heading heading-inline">
+          <div><p class="eyebrow">02 — A CLOSER LOOK</p><h2 id="featuredTitle">Selected from<br><em>the collection.</em></h2></div>
+          <a class="text-link" href="#catalogue">View all 56 products <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="featured-grid" id="featuredGrid"></div>
+      </div>
+    </section>
+
+    <section class="everyday-section section-shell" aria-labelledby="everydayTitle">
+      <div class="everyday-heading">
+        <p class="eyebrow">03 — THE EVERYDAY SET</p>
+        <h2 id="everydayTitle">Small rituals.<br><em>Thoughtfully found.</em></h2>
+        <p>Browse a few familiar formats across the Selpak catalogue. Names, pack formats and prices follow the 2026 source.</p>
+        <a class="button button-outline" href="#catalogue">See the full range <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="everyday-grid" id="everydayGrid"></div>
+    </section>
+
+    <section class="story-section" id="story" aria-labelledby="storyTitle">
+      <div class="story-image-panel">
+        <div class="story-image-frame"><img src="assets/catalogue/img-007.png" alt="Selpak Toilet Roll packaging shown in the supplied 2026 product catalogue" loading="lazy"></div>
+        <span class="story-image-caption">SELPAK · 2026 PRODUCT CATALOGUE</span>
+      </div>
+      <div class="story-copy">
+        <p class="eyebrow">04 — A NOTE ON THE RANGE</p>
+        <h2 id="storyTitle">One catalogue.<br><em>Many everyday formats.</em></h2>
+        <p>This storefront brings the Selpak 2026 product catalogue into one calm, searchable place. Explore the consumer range alongside professional paper formats, with original catalogue imagery and the details that are actually listed.</p>
+        <a class="text-link" href="#catalogue">Explore the source-led range <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="story-number" aria-hidden="true">S<span>/</span>26</div>
+    </section>
+
+    <section class="clarity-section section-shell" aria-labelledby="clarityTitle">
+      <div class="section-heading heading-inline">
+        <div><p class="eyebrow">05 — MADE CLEAR</p><h2 id="clarityTitle">The details,<br><em>without the guesswork.</em></h2></div>
+        <p class="section-lede">A catalogue-led shopping experience that keeps the source close at hand.</p>
+      </div>
+      <div class="clarity-grid">
+        <article class="clarity-card"><span class="clarity-number">01</span><div class="clarity-icon icon-photo" aria-hidden="true"><span></span><i></i></div><h3>Original imagery</h3><p>Product visuals are taken from the supplied Selpak 2026 catalogue.</p></article>
+        <article class="clarity-card"><span class="clarity-number">02</span><div class="clarity-icon icon-price" aria-hidden="true">₹</div><h3>Listed MRPs only</h3><p>Prices appear only where the catalogue provides an M.R.P.</p></article>
+        <article class="clarity-card"><span class="clarity-number">03</span><div class="clarity-icon icon-spec" aria-hidden="true"><span></span><span></span><span></span></div><h3>Details from source</h3><p>Pack quantities, barcodes and technical details are shown when listed.</p></article>
+      </div>
+    </section>
+
+    <section class="catalogue-section" id="catalogue" aria-labelledby="catalogueTitle">
+      <div class="section-shell">
+        <div class="section-heading catalogue-heading">
+          <div><p class="eyebrow">06 — SHOP THE CATALOGUE</p><h2 id="catalogueTitle">The complete<br><em>Selpak collection.</em></h2></div>
+          <p class="section-lede">Search, filter and sort the full range. A price is shown only for products with an M.R.P. in the catalogue.</p>
+        </div>
+        <div class="catalogue-toolbar">
+          <label class="search-field"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.5"></circle><path d="m16 16 4.2 4.2"></path></svg><span class="sr-only">Search products</span><input id="searchInput" type="search" placeholder="Search by product or barcode" autocomplete="off"><kbd>/</kbd></label>
+          <label class="sort-select"><span>Sort by</span><select id="sortSelect"><option value="featured">Featured</option><option value="price-asc">Price: low to high</option><option value="price-desc">Price: high to low</option><option value="name-asc">Name: A–Z</option><option value="name-desc">Name: Z–A</option></select></label>
+          <button class="filter-toggle" id="filterToggle" type="button" aria-expanded="false" aria-controls="filterPanel"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M7 12h10m-7 6h4"></path></svg> Filters <span id="filterActiveDot"></span></button>
+        </div>
+        <div class="catalogue-layout">
+          <aside class="filter-panel" id="filterPanel" aria-label="Product filters">
+            <div class="filter-header"><span>Refine</span><button type="button" id="resetFilters">Reset all</button></div>
+            <div class="filter-group"><label for="categoryFilter">Collection</label><select id="categoryFilter"><option value="all">All collections</option></select></div>
+            <div class="filter-group"><div class="filter-label-row"><label>Price range</label><span id="priceRangeSummary">₹0 – ₹2,650</span></div><div class="range-pair"><label><span>From</span><input type="range" id="minPrice" min="0" max="2650" step="10" value="0"></label><label><span>To</span><input type="range" id="maxPrice" min="0" max="2650" step="10" value="2650"></label></div><div class="range-labels"><span id="minPriceValue">₹0</span><span id="maxPriceValue">₹2,650</span></div></div>
+            <label class="check-line"><input type="checkbox" id="includeUnpriced" checked><span>Include items with no listed M.R.P.</span></label>
+            <div class="filter-footnote">Professional catalogue entries may have specifications but no listed price.</div>
+          </aside>
+          <div class="catalogue-results">
+            <div class="results-bar"><p id="catalogueCount" aria-live="polite">56 products</p><p>SELPAK · CATALOGUE 2026</p></div>
+            <div class="product-grid" id="productGrid"></div>
+            <div class="empty-state" id="emptyState" hidden><span class="empty-glyph">S</span><h3>No products found</h3><p>Try a different search or reset the filters.</p><button class="text-link" type="button" id="emptyReset">Reset filters <span aria-hidden="true">↗</span></button></div>
+          </div>
+        </div>
+        <p class="catalogue-disclaimer">M.R.P. and product information are transcribed from the supplied Selpak Product Catalogue 2026. The demo checkout does not process a payment or place an order.</p>
+      </div>
+    </section>
+
+    <section class="newsletter-section section-shell" aria-labelledby="newsletterTitle">
+      <div class="newsletter-mark" aria-hidden="true">S<span>.</span></div>
+      <div class="newsletter-copy"><p class="eyebrow">A LITTLE NOTE, NOW AND THEN</p><h2 id="newsletterTitle">Stay in the<br><em>everyday loop.</em></h2><p>Join the newsletter list for catalogue notes and new collection updates.</p></div>
+      <form class="newsletter-form" id="newsletterForm"><label for="newsletterEmail">Your email address</label><div class="newsletter-input-wrap"><input id="newsletterEmail" type="email" placeholder="name@example.com" required><button type="submit" aria-label="Join newsletter"><span>Join the list</span><b aria-hidden="true">↗</b></button></div><p class="form-note" id="newsletterMessage">This is a local demo. Your email will not be sent or stored.</p></form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-main">
+      <a class="brand footer-brand" href="#top"><img src="assets/selpak-mark.png" alt="" width="44" height="40"><span class="brand-word">Selpak<span class="brand-period">.</span></span></a>
+      <div class="footer-note"><p>For the everyday,<br>considered.</p><span>A catalogue-led Selpak experience.</span></div>
+      <div class="footer-links"><span class="footer-label">EXPLORE</span><a href="#collections">Collections</a><a href="#catalogue">Shop all</a><a href="#story">About this catalogue</a></div>
+      <div class="footer-links"><span class="footer-label">THE DETAILS</span><a href="#catalogue">2026 product range</a><a href="#clarityTitle">Listed M.R.P.s</a><a href="#newsletterTitle">Newsletter</a></div>
+      <a class="back-top" href="#top" aria-label="Back to top">↑<span>BACK TO TOP</span></a>
+    </div>
+    <div class="footer-bottom"><span>© 2026 SELPAK · CATALOGUE-LED STOREFRONT</span><span>PRICES AND SPECIFICATIONS AS LISTED IN THE SUPPLIED CATALOGUE</span><span>INDIA · ₹</span></div>
+  </footer>
+
+  <div class="drawer-backdrop" id="drawerBackdrop" hidden></div>
+  <aside class="side-drawer" id="cartDrawer" aria-labelledby="cartTitle" aria-hidden="true" inert>
+    <div class="drawer-top"><div><p class="eyebrow">YOUR SELECTION</p><h2 id="cartTitle">Shopping bag <span id="drawerCartCount">(0)</span></h2></div><button class="close-button" type="button" data-close-drawer aria-label="Close bag">×</button></div>
+    <div class="drawer-content" id="cartItems"></div>
+    <div class="drawer-empty" id="cartEmpty"><div class="empty-glyph">S</div><h3>Your bag is waiting.</h3><p>Find a format that suits your everyday.</p><button type="button" class="button button-outline" data-close-drawer data-go-catalogue>Explore the catalogue</button></div>
+    <div class="drawer-bottom" id="cartSummary"><div class="subtotal-line"><span>Catalogue-MRP subtotal</span><strong id="cartSubtotal">₹0</strong></div><p>Illustrative subtotal using listed M.R.P.s only. No delivery fee or taxes are included.</p><button class="button button-primary checkout-button" type="button" id="checkoutOpen">Continue to demo checkout <span aria-hidden="true">↗</span></button></div>
+  </aside>
+
+  <aside class="side-drawer" id="wishlistDrawer" aria-labelledby="wishlistTitle" aria-hidden="true" inert>
+    <div class="drawer-top"><div><p class="eyebrow">YOUR EDIT</p><h2 id="wishlistTitle">Saved pieces <span id="drawerWishlistCount">(0)</span></h2></div><button class="close-button" type="button" data-close-drawer aria-label="Close wishlist">×</button></div>
+    <div class="drawer-content" id="wishlistItems"></div>
+    <div class="drawer-empty" id="wishlistEmpty"><div class="empty-glyph">♡</div><h3>Nothing saved yet.</h3><p>Tap the heart on any product to keep it close.</p><button type="button" class="button button-outline" data-close-drawer data-go-catalogue>Discover the collection</button></div>
+  </aside>
+
+  <dialog class="product-dialog" id="productDialog" aria-label="Product details"><div id="productDialogContent"></div></dialog>
+  <dialog class="checkout-dialog" id="checkoutDialog" aria-labelledby="checkoutTitle"><div class="checkout-dialog-inner"><div class="dialog-heading"><div><p class="eyebrow">A LOCAL DEMONSTRATION</p><h2 id="checkoutTitle">Checkout, <em>without payment.</em></h2></div><button class="close-button" type="button" data-close-checkout aria-label="Close checkout">×</button></div><div id="checkoutContent"><p class="checkout-intro">Enter sample details to complete the demo flow. Nothing is transmitted, charged or ordered.</p><div class="checkout-total"><span>Catalogue-MRP subtotal</span><strong id="checkoutSubtotal">₹0</strong></div><form id="checkoutForm" class="checkout-form"><label>Full name<input name="name" autocomplete="name" required></label><label>Email address<input name="email" type="email" autocomplete="email" required></label><label>Delivery address<textarea name="address" rows="3" autocomplete="street-address" required></textarea></label><button class="button button-primary" type="submit">Complete demo checkout <span aria-hidden="true">↗</span></button><p class="form-note">Demo only — no real payment, delivery or order placement.</p></form></div></div></dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
